@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Padi pictures | Professional Photography Studio</title>
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Mobile menu toggle -->
+<button class="mobile-menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+
+<header>
+  <div class="nav-container">
+    <div class="logo-area">
+      <a href="#home" class="logo-link">
+        <img src="logo.jpg" alt="Lumina Captures" class="nav-logo">
+      </a>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero" style="background-image: url('baqckground.jpg');">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>PADI PICTURES</h1>
+    <div class="hero-tagline">Capturing Moments That Last Forever</div>
+    <div class="hero-tagline sub">Professional Photography & Videography</div>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn">Book Now</a>
+      <a href="#portfolio" class="btn btn-outline-light">View Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <!-- PORTFOLIO SECTION - ADD YOUR LOCAL IMAGES HERE -->
+  <section id="portfolio">
+    <h2 class="section-title">Portfolio</h2>
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="weddings"> Culture</button>
+      <button class="filter-btn" data-filter="events"> Events</button>
+      <button class="filter-btn" data-filter="portraits"> Portraits</button>
+      <button class="filter-btn" data-filter="birthdays"> Birthdays</button>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid">
+      <!-- ===== WEDDINGS CATEGORY - Replace 'images/weddings/...' with your actual image paths ===== -->
+      <div class="portfolio-item" data-category="weddings" data-img="images/weddings/wedding-1.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="c7.jpg" alt="Garden Wedding" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Wedding+Image'">
+        </div>
+        <div class="img-category"> Culture</div>
+      </div>
+      <div class="portfolio-item" data-category="weddings" data-img="images/weddings/wedding-2.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="c3.jpg" alt="Church Ceremony" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Wedding+Image'">
+        </div>
+        <div class="img-category"> Culture</div>
+      </div>
+      <div class="portfolio-item" data-category="weddings" data-img="images/weddings/wedding-3.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="ev4.jpg" alt="Beach Wedding" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Wedding+Image'">
+        </div>
+        <div class="img-category"> Culture</div>
+      </div>
+
+      <!-- ===== EVENTS CATEGORY - Replace with your event images ===== -->
+      <div class="portfolio-item" data-category="events" data-img="images/events/event-1.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="ba1.jpg" alt="Corporate Gala" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Event+Image'">
+        </div>
+        <div class="img-category"> Events</div>
+      </div>
+      <div class="portfolio-item" data-category="events" data-img="images/events/event-2.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="ev3.jpg" alt="Music Festival" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Event+Image'">
+        </div>
+        <div class="img-category"> Events</div>
+      </div>
+      <div class="portfolio-item" data-category="events" data-img="images/events/event-3.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="r1.jpg" alt="Conference" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Event+Image'">
+        </div>
+        <div class="img-category"> Events</div>
+      </div>
+
+      <!-- ===== PORTRAITS CATEGORY - Replace with your portrait images ===== -->
+      <div class="portfolio-item" data-category="portraits" data-img="images/portraits/portrait-1.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="n1.jpg" alt="Elegant Portrait" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Portrait+Image'">
+        </div>
+        <div class="img-category"> Portraits</div>
+      </div>
+      <div class="portfolio-item" data-category="portraits" data-img="images/portraits/portrait-2.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="n2.jpg" alt="Creative Studio" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Portrait+Image'">
+        </div>
+        <div class="img-category"> Portraits</div>
+      </div>
+      <div class="portfolio-item" data-category="portraits" data-img="images/portraits/portrait-4.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="ev2.jpg" alt="Urban Portrait" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Portrait+Image'">
+        </div>
+        <div class="img-category"> Portraits</div>
+      </div>
+
+      <!-- ===== BIRTHDAYS CATEGORY - Replace with your birthday images ===== -->
+      <div class="portfolio-item" data-category="birthdays" data-img="images/birthdays/birthday-1.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="s5.jpg" alt="Birthday Bash" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Birthday+Image'">
+        </div>
+        <div class="img-category"> Sports</div>
+      </div>
+      <div class="portfolio-item" data-category="birthdays" data-img="images/birthdays/birthday-2.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="s4.jpg" alt="Pre-Birthday Party" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Birthday+Image'">
+        </div>
+        <div class="img-category"> Sports</div>
+        </div>
+      <div class="portfolio-item" data-category="birthdays" data-img="images/birthdays/birthday-4.jpg">
+        <div class="portfolio-img-wrapper">
+          <img src="s6.jpg" alt="Kids Party" onerror="this.src='https://via.placeholder.com/600x450?text=Add+Your+Birthday+Image'">
+        </div>
+        <div class="img-category"> Sports</div>
+      </div>
+    <div id="noResultsMsg" class="no-results" style="display:none;">No images in this category. Try another!</div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+<section id="about">
+  <div class="about-wrapper">
+    <div class="about-text">
+      <h2 class="section-title" style="text-align:left; margin-bottom:24px;">About Us</h2>
+      <p>We are a professional photography team based in <strong>Juba, South Sudan</strong>, specializing in weddings, events, creative shoots, and birthday celebrations. With over <strong>6+ years of experience</strong>, we blend artistic vision with documentary-style storytelling.</p>
+      <p>Our approach: natural light, candid emotions, and timeless elegance. Every click is a memory that lasts forever. We've covered over 250+ events and countless portrait sessions — trust the experts who care.</p>
+      <div class="about-sign">— PADI PICTURES</div>
+    </div>
+    <div class="about-img">
+      <img src="logo.jpg" alt="Photographer at work" loading="lazy">
+    </div>
+  </div>
+</section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card"><i class="fas fa-ring"></i><h3>Wedding Photography</h3><p>Full-day coverage, candid & traditional</p></div>
+      <div class="service-card"><i class="fas fa-calendar-alt"></i><h3>Event Coverage</h3><p>Corporate, galas, birthdays, & more</p></div>
+      <div class="service-card"><i class="fas fa-camera"></i><h3>Studio Shoots</h3><p>Portraits, fashion, branding</p></div>
+      <div class="service-card"><i class="fas fa-video"></i><h3>Videography</h3><p>Cinematic highlight reels & full edits</p></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2 class="section-title">What Clients Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"Absolutely stunning work! The team captured every precious moment of our wedding. Highly professional and delivered beyond expectations!"</p><div class="client-name">— Amanda & James</div></div>
+      <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"Padi Pictures made our corporate gala shine. The photos were crisp and editorial. Couldn't recommend more."</p><div class="client-name">— Daniel</div></div>
+      <div class="testimonial-card"><i class="fas fa-quote-left"></i><p>"From booking to final delivery, everything was seamless. Creative and patient photographers!"</p><div class="client-name">— Sarah K.</div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT + BOOKING + MAP -->
+  <section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="contact-booking-row">
+      <div class="contact-info">
+        <div class="contact-detail"><i class="fas fa-phone-alt"></i> <span>+211 912 345 678</span></div>
+        <div class="contact-detail"><i class="fab fa-whatsapp"></i> <span>+211 912 345 678 (WhatsApp)</span></div>
+        <div class="contact-detail"><i class="fas fa-envelope"></i> <span>hello@padipictures.com</span></div>
+        <div class="contact-detail"><i class="fas fa-map-marker-alt"></i> <span>Juba, South Sudan – Hai Cinema</span></div>
+        <div class="map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15916.987182272327!2d31.58842645!3d4.8426812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1769a1f92f673e8f%3A0x63d8e5eb6e1bdb3b!2sJuba%2C%20South%20Sudan!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus" width="100%" height="200" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div style="margin-top: 20px;">
+          <a href="https://wa.me/211912345678?text=Hello%20Lumina%2C%20I'd%20like%20to%20book%20a%20session!" target="_blank" class="whatsapp-btn-large"><i class="fab fa-whatsapp"></i> Book a session via WhatsApp</a>
+        </div>
+      </div>
+      <div class="booking-form">
+        <h3>Request Booking</h3>
+        <form id="demoBookingForm">
+          <div class="form-group"><input type="text" id="name" placeholder="Your full name" required></div>
+          <div class="form-group"><input type="email" id="email" placeholder="Email address" required></div>
+          <div class="form-group"><input type="date" id="shootDate" required></div>
+          <div class="form-group">
+            <select id="shootType" required>
+              <option value="">Select type of shoot</option>
+              <option>Wedding Photography</option>
+              <option>Event Coverage</option>
+              <option>Studio Portrait</option>
+              <option>Birthday Shoot</option>
+              <option>Videography</option>
+            </select>
+          </div>
+          <button type="submit" class="btn submit-btn">Send Request (Demo)</button>
+          <p id="formFeedback" style="margin-top: 14px; font-size: 0.8rem; color: #bc8a5f;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>© 2026 Padi Captures — Timeless photography, stories that last. Juba, South Sudan</p>
+  <p> BUILT BY YAK TECHNOLOGIES </p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/211912345678?text=Hi%20Lumina%2C%20I%20want%20to%20book%20a%20shoot!" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<!-- Lightbox Gallery -->
+<div id="lightbox" class="lightbox">
+  <span class="close-lightbox">&times;</span>
+  <div class="nav-arrow nav-left" id="prevImage"><i class="fas fa-chevron-left"></i></div>
+  <img id="lightboxImg" src="" alt="preview">
+  <div class="nav-arrow nav-right" id="nextImage"><i class="fas fa-chevron-right"></i></div>
+  <div class="lightbox-category-title" id="lightboxCategory"></div>
+  <div class="lightbox-nav">← → Navigate or press ESC</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
